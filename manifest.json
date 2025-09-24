@@ -1,0 +1,13 @@
+{
+  "name": "CoP Mobile Learning – KSA",
+  "short_name": "CoP KSA",
+  "description": "منصة مجتمعات الممارسة للتعلم المتنقل (طلاب/معلمون) تحت إشراف وزارة التعليم.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
